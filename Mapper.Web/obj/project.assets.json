@@ -1,0 +1,146 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "Mapper.Communication/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/Mapper.Communication.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Mapper.Communication.dll": {}
+        }
+      },
+      "Mapper.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "Mapper.Communication": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Mapper.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Mapper.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Mapper.Communication/1.0.0": {
+      "type": "project",
+      "path": "../Mapper.Communication/Mapper.Communication.csproj",
+      "msbuildProject": "../Mapper.Communication/Mapper.Communication.csproj"
+    },
+    "Mapper.Domain/1.0.0": {
+      "type": "project",
+      "path": "../Mapper.Domain/Mapper.Domain.csproj",
+      "msbuildProject": "../Mapper.Domain/Mapper.Domain.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "Mapper.Domain >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\Thiago Luiz\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Meu Portifólio\\C#\\Sistema portfolio\\Mapper\\Mapper.Web\\Mapper.Web.csproj",
+      "projectName": "Mapper.Web",
+      "projectPath": "C:\\Meu Portifólio\\C#\\Sistema portfolio\\Mapper\\Mapper.Web\\Mapper.Web.csproj",
+      "packagesPath": "C:\\Users\\Thiago Luiz\\.nuget\\packages\\",
+      "outputPath": "C:\\Meu Portifólio\\C#\\Sistema portfolio\\Mapper\\Mapper.Web\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\Thiago Luiz\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "C:\\Meu Portifólio\\C#\\Sistema portfolio\\Mapper\\Mapper.Domain\\Mapper.Domain.csproj": {
+              "projectPath": "C:\\Meu Portifólio\\C#\\Sistema portfolio\\Mapper\\Mapper.Domain\\Mapper.Domain.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[8.0.22, 8.0.22]"
+          },
+          {
+            "name": "Microsoft.Net.Sdk.Compilers.Toolset",
+            "version": "[9.0.307, 9.0.307]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Host.win-x64",
+            "version": "[8.0.22, 8.0.22]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[8.0.22, 8.0.22]"
+          },
+          {
+            "name": "Microsoft.WindowsDesktop.App.Ref",
+            "version": "[8.0.22, 8.0.22]"
+          }
+        ],
+        "frameworkReferences": {
+          "Microsoft.AspNetCore.App": {
+            "privateAssets": "none"
+          },
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.307/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

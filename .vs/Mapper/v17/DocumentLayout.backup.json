@@ -1,0 +1,204 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Meu Portif\u00F3lio\\C#\\Sistema portfolio\\Mapper\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{248D6CC7-3D5C-45B8-9DFE-16009403C9E1}|Mapper.Domain\\Mapper.Domain.csproj|c:\\meu portif\u00F3lio\\c#\\sistema portfolio\\mapper\\mapper.domain\\models\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{248D6CC7-3D5C-45B8-9DFE-16009403C9E1}|Mapper.Domain\\Mapper.Domain.csproj|solutionrelative:mapper.domain\\models\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{248D6CC7-3D5C-45B8-9DFE-16009403C9E1}|Mapper.Domain\\Mapper.Domain.csproj|c:\\meu portif\u00F3lio\\c#\\sistema portfolio\\mapper\\mapper.domain\\models\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{248D6CC7-3D5C-45B8-9DFE-16009403C9E1}|Mapper.Domain\\Mapper.Domain.csproj|solutionrelative:mapper.domain\\models\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA57CBAA-A521-40B3-A7B6-AC9FEEDA7712}|Mapper.Infrastructure\\Mapper.Infrastructure.csproj|c:\\meu portif\u00F3lio\\c#\\sistema portfolio\\mapper\\mapper.infrastructure\\repository\\equipamentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA57CBAA-A521-40B3-A7B6-AC9FEEDA7712}|Mapper.Infrastructure\\Mapper.Infrastructure.csproj|solutionrelative:mapper.infrastructure\\repository\\equipamentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{248D6CC7-3D5C-45B8-9DFE-16009403C9E1}|Mapper.Domain\\Mapper.Domain.csproj|c:\\meu portif\u00F3lio\\c#\\sistema portfolio\\mapper\\mapper.domain\\models\\entities\\equipament.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{248D6CC7-3D5C-45B8-9DFE-16009403C9E1}|Mapper.Domain\\Mapper.Domain.csproj|solutionrelative:mapper.domain\\models\\entities\\equipament.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E1A55D8-A66B-407D-A6A1-D1B9DA984C07}|Mapper.Communication\\Mapper.Communication.csproj|c:\\meu portif\u00F3lio\\c#\\sistema portfolio\\mapper\\mapper.communication\\resources\\exceptionsresource.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{1E1A55D8-A66B-407D-A6A1-D1B9DA984C07}|Mapper.Communication\\Mapper.Communication.csproj|solutionrelative:mapper.communication\\resources\\exceptionsresource.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA57CBAA-A521-40B3-A7B6-AC9FEEDA7712}|Mapper.Infrastructure\\Mapper.Infrastructure.csproj|c:\\meu portif\u00F3lio\\c#\\sistema portfolio\\mapper\\mapper.infrastructure\\database\\mappercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA57CBAA-A521-40B3-A7B6-AC9FEEDA7712}|Mapper.Infrastructure\\Mapper.Infrastructure.csproj|solutionrelative:mapper.infrastructure\\database\\mappercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{248D6CC7-3D5C-45B8-9DFE-16009403C9E1}|Mapper.Domain\\Mapper.Domain.csproj|c:\\meu portif\u00F3lio\\c#\\sistema portfolio\\mapper\\mapper.domain\\models\\enums\\statusequipament.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{248D6CC7-3D5C-45B8-9DFE-16009403C9E1}|Mapper.Domain\\Mapper.Domain.csproj|solutionrelative:mapper.domain\\models\\enums\\statusequipament.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{248D6CC7-3D5C-45B8-9DFE-16009403C9E1}|Mapper.Domain\\Mapper.Domain.csproj|c:\\meu portif\u00F3lio\\c#\\sistema portfolio\\mapper\\mapper.domain\\models\\entities\\basedb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{248D6CC7-3D5C-45B8-9DFE-16009403C9E1}|Mapper.Domain\\Mapper.Domain.csproj|solutionrelative:mapper.domain\\models\\entities\\basedb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EE455AB-2834-40DE-A0E9-E64D3E2527DF}|Mapper.Web\\Mapper.Web.csproj|c:\\meu portif\u00F3lio\\c#\\sistema portfolio\\mapper\\mapper.web\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9EE455AB-2834-40DE-A0E9-E64D3E2527DF}|Mapper.Web\\Mapper.Web.csproj|solutionrelative:mapper.web\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Equipament.cs",
+              "DocumentMoniker": "C:\\Meu Portif\u00F3lio\\C#\\Sistema portfolio\\Mapper\\Mapper.Domain\\Models\\Entities\\Equipament.cs",
+              "RelativeDocumentMoniker": "Mapper.Domain\\Models\\Entities\\Equipament.cs",
+              "ToolTip": "C:\\Meu Portif\u00F3lio\\C#\\Sistema portfolio\\Mapper\\Mapper.Domain\\Models\\Entities\\Equipament.cs",
+              "RelativeToolTip": "Mapper.Domain\\Models\\Entities\\Equipament.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T19:34:35.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EquipamentRepository.cs",
+              "DocumentMoniker": "C:\\Meu Portif\u00F3lio\\C#\\Sistema portfolio\\Mapper\\Mapper.Infrastructure\\Repository\\EquipamentRepository.cs",
+              "RelativeDocumentMoniker": "Mapper.Infrastructure\\Repository\\EquipamentRepository.cs",
+              "ToolTip": "C:\\Meu Portif\u00F3lio\\C#\\Sistema portfolio\\Mapper\\Mapper.Infrastructure\\Repository\\EquipamentRepository.cs",
+              "RelativeToolTip": "Mapper.Infrastructure\\Repository\\EquipamentRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAADAAAAB4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T19:02:30.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Meu Portif\u00F3lio\\C#\\Sistema portfolio\\Mapper\\Mapper.Domain\\Models\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "Mapper.Domain\\Models\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Meu Portif\u00F3lio\\C#\\Sistema portfolio\\Mapper\\Mapper.Domain\\Models\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "Mapper.Domain\\Models\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T17:50:46.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Meu Portif\u00F3lio\\C#\\Sistema portfolio\\Mapper\\Mapper.Domain\\Models\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "Mapper.Domain\\Models\\Entities\\Category.cs",
+              "ToolTip": "C:\\Meu Portif\u00F3lio\\C#\\Sistema portfolio\\Mapper\\Mapper.Domain\\Models\\Entities\\Category.cs",
+              "RelativeToolTip": "Mapper.Domain\\Models\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T21:11:16.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ExceptionsResource.resx",
+              "DocumentMoniker": "C:\\Meu Portif\u00F3lio\\C#\\Sistema portfolio\\Mapper\\Mapper.Communication\\Resources\\ExceptionsResource.resx",
+              "RelativeDocumentMoniker": "Mapper.Communication\\Resources\\ExceptionsResource.resx",
+              "ToolTip": "C:\\Meu Portif\u00F3lio\\C#\\Sistema portfolio\\Mapper\\Mapper.Communication\\Resources\\ExceptionsResource.resx",
+              "RelativeToolTip": "Mapper.Communication\\Resources\\ExceptionsResource.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-01-04T18:50:10.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MapperContext.cs",
+              "DocumentMoniker": "C:\\Meu Portif\u00F3lio\\C#\\Sistema portfolio\\Mapper\\Mapper.Infrastructure\\DataBase\\MapperContext.cs",
+              "RelativeDocumentMoniker": "Mapper.Infrastructure\\DataBase\\MapperContext.cs",
+              "ToolTip": "C:\\Meu Portif\u00F3lio\\C#\\Sistema portfolio\\Mapper\\Mapper.Infrastructure\\DataBase\\MapperContext.cs",
+              "RelativeToolTip": "Mapper.Infrastructure\\DataBase\\MapperContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T17:38:07.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Meu Portif\u00F3lio\\C#\\Sistema portfolio\\Mapper\\Mapper.Web\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "Mapper.Web\\Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Meu Portif\u00F3lio\\C#\\Sistema portfolio\\Mapper\\Mapper.Web\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "Mapper.Web\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T17:22:14.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BaseDb.cs",
+              "DocumentMoniker": "C:\\Meu Portif\u00F3lio\\C#\\Sistema portfolio\\Mapper\\Mapper.Domain\\Models\\Entities\\BaseDb.cs",
+              "RelativeDocumentMoniker": "Mapper.Domain\\Models\\Entities\\BaseDb.cs",
+              "ToolTip": "C:\\Meu Portif\u00F3lio\\C#\\Sistema portfolio\\Mapper\\Mapper.Domain\\Models\\Entities\\BaseDb.cs",
+              "RelativeToolTip": "Mapper.Domain\\Models\\Entities\\BaseDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T17:16:18.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StatusEquipament.cs",
+              "DocumentMoniker": "C:\\Meu Portif\u00F3lio\\C#\\Sistema portfolio\\Mapper\\Mapper.Domain\\Models\\Enums\\StatusEquipament.cs",
+              "RelativeDocumentMoniker": "Mapper.Domain\\Models\\Enums\\StatusEquipament.cs",
+              "ToolTip": "C:\\Meu Portif\u00F3lio\\C#\\Sistema portfolio\\Mapper\\Mapper.Domain\\Models\\Enums\\StatusEquipament.cs",
+              "RelativeToolTip": "Mapper.Domain\\Models\\Enums\\StatusEquipament.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T21:22:29.262Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

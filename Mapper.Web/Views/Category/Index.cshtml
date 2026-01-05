@@ -1,0 +1,30 @@
+﻿@model IEnumerable<Mapper.Domain.Models.Entities.Category>
+@{
+	ViewData["Title"] = "Categorias";
+}
+<h1>@ViewData["Title"]</h1>
+
+<table class="table">
+	<thead>
+		<tr>
+			<th>@Html.DisplayNameFor(model=>model.Id)</th>
+			<th>@Html.DisplayNameFor(model=> model.Name)</th>
+			<th>Ações</th>
+		</tr>
+	</thead>
+	<tbody>
+		@foreach(var item in Model)
+		{
+			<tr>
+				<th>@Html.DisplayFor(xmodel=> item.Id)</th>
+				<th>@Html.DisplayFor(xmodel=> item.Name)</th>
+				<th>
+					<a asp-action="Edit" asp-route-id="@item.Id">Edit</a>
+					<a asp-action="Details" asp-route-id="@item.Id">Details</a>
+					<a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+				</th>
+			</tr>
+			
+		}
+	</tbody>
+</table>
